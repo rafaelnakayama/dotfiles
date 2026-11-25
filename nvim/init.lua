@@ -7,6 +7,10 @@
 -- 	'brew install basedpyright jdtls'
 -- 	'brew install sqlcmd libpq && brew link --force libpq'
 -- 	'brew install ruff google-java-format sql-formatter'
+-- 	'brew install lua-language-server zls yaml-language-server vscode-langservers-extracted'
+-- 	'brew install go && GOBIN=~/.local/bin go install github.com/sqls-server/sqls@latest'
+--
+-- 	clangd comes with the Xcode Command Line Tools ('xcode-select --install')
 
 vim.opt.confirm = true
 vim.opt.number = true
@@ -30,4 +34,7 @@ require("plugins.telescope")
 require("plugins.treesitter")
 require("plugins.lsp")
 require("plugins.format")
+require("plugins.git")
+require("plugins.markdown")
+require("plugins.misc")
 require("config.run")

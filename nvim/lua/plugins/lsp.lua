@@ -1,5 +1,7 @@
 vim.pack.add({
 	{ src = 'https://github.com/neovim/nvim-lspconfig' },
+	{ src = 'https://github.com/folke/lazydev.nvim' },
+	{ src = 'https://github.com/b0o/SchemaStore.nvim' },
 
 	-- completion (1.* tags ship a prebuilt binary)
 
@@ -21,5 +23,22 @@ vim.lsp.config("jdtls", {
 	end,
 })
 
-vim.lsp.enable({ "basedpyright", "jdtls" })
+-- lazydev teaches lua_ls about the vim.* api, for editing this config
+
+require("lazydev").setup()
+
+-- schemastore knows the keys of common files like package.json or docker-compose.yml
+
+vim.lsp.config("jsonls", {
+	settings = {
+		json = { schemas = require("schemastore").json.schemas(), validate = { enable = true } },
+	},
+})
+vim.lsp.config("yamlls", {
+	settings = {
+		yaml = { schemaStore = { enable = false, url = "" }, schemas = require("schemastore").yaml.schemas() },
+	},
+})
+
+vim.lsp.enable({ "basedpyright", "jdtls", "lua_ls", "clangd", "zls", "sqls", "jsonls", "yamlls" })
 vim.diagnostic.config({ virtual_text = true })

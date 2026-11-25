@@ -3,7 +3,6 @@ vim.pack.add({
 	{ src = 'https://github.com/nvim-tree/nvim-tree.lua' },
 	{ src = 'https://github.com/folke/tokyonight.nvim' },
 	{ src = 'https://github.com/nvim-lualine/lualine.nvim' },
-	{ src = 'https://github.com/lewis6991/gitsigns.nvim' },
 })
 
 -- night: same tokyo night style as the terminal
@@ -25,5 +24,3 @@ require("lualine").setup({
 		section_separators = "",
 	},
 })
-
-require("gitsigns").setup()
