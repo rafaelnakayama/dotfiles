@@ -1,4 +1,17 @@
-theme = TokyoNight Night
+# Matrix base, retuned to the same greens as the nvim colorscheme. to go
+# back, set theme = TokyoNight Night and drop the overrides under it
+theme = Matrix
+background = #000000
+foreground = #9fdf9f
+cursor-color = #4caf50
+selection-background = #0a140a
+
+# Matrix makes red and yellow green too; keep errors and warnings readable
+palette = 1=#ff5f5f
+palette = 9=#ff5f5f
+palette = 3=#ffaf00
+palette = 11=#ffaf00
+
 font-family = Comic Mono
 font-size = 13
 
