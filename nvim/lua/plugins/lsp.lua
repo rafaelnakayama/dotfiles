@@ -3,8 +3,9 @@ vim.pack.add({
 	{ src = 'https://github.com/folke/lazydev.nvim' },
 	{ src = 'https://github.com/b0o/SchemaStore.nvim' },
 
-	-- completion (1.* tags ship a prebuilt binary)
+	-- completion (1.* tags ship a prebuilt binary); blink finds friendly-snippets on its own
 
+	{ src = 'https://github.com/rafamadriz/friendly-snippets' },
 	{ src = 'https://github.com/saghen/blink.cmp', version = vim.version.range('1.*') },
 })
 
@@ -41,4 +42,8 @@ vim.lsp.config("yamlls", {
 })
 
 vim.lsp.enable({ "basedpyright", "jdtls", "lua_ls", "clangd", "zls", "sqls", "jsonls", "yamlls" })
-vim.diagnostic.config({ virtual_text = true })
+-- the full message, wrapped, under the cursor line only; other lines keep the underline and sign
+vim.diagnostic.config({ virtual_lines = { current_line = true } })
+
+-- every diagnostic of the open buffers in the quickfix list (]q / [q to walk it)
+vim.keymap.set("n", "<leader>q", vim.diagnostic.setqflist, { desc = "Diagnostics to quickfix" })

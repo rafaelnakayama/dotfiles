@@ -10,6 +10,8 @@
 -- 	'brew install lua-language-server zls yaml-language-server vscode-langservers-extracted'
 -- 	'brew install go && GOBIN=~/.local/bin go install github.com/sqls-server/sqls@latest'
 --
+-- 	'brew install node' (markdown-preview builds its browser app with npm)
+--
 -- 	clangd comes with the Xcode Command Line Tools ('xcode-select --install')
 
 vim.opt.confirm = true
@@ -33,6 +35,7 @@ require("plugins.ui")
 require("plugins.telescope")
 require("plugins.treesitter")
 require("plugins.lsp")
+require("plugins.test")
 require("plugins.format")
 require("plugins.git")
 require("plugins.markdown")

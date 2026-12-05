@@ -4,7 +4,7 @@ vim.pack.add({
 
 require("nvim-treesitter").setup()
 
--- highlighting; render-markdown and checkmate also read the markdown parsers
+-- highlighting; checkmate also reads the markdown parsers, neotest the python one
 
 require("nvim-treesitter").install({ "python", "java", "sql", "markdown", "markdown_inline" })
 
