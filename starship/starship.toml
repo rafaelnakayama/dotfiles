@@ -68,7 +68,7 @@ format = '[[ $symbol ($version) ](fg:#4caf50 bg:#0a140a)]($style)'
 
 [time]
 disabled = false
-time_format = "%R" # Hour:Minute Format
+time_format = "%R"
 style = "bg:#050a05"
 format = '[[  $time ](fg:#9fdf9f bg:#050a05)]($style)'
 
@@ -85,7 +85,7 @@ format = "[ $user ]($style)"
 
 [os.symbols]
 Windows = "󰍲"
-Ubuntu = "󰌽" # the penguin, not the Ubuntu logo
+Ubuntu = "󰌽"
 SUSE = ""
 Raspbian = "󰐿"
 Mint = "󰣭"

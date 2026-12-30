@@ -3,9 +3,6 @@ vim.pack.add({
 	{ src = 'https://github.com/tpope/vim-fugitive' },
 })
 
--- a hunk is one block of changed lines; these act on the hunk under the cursor.
--- whole-file git work (add, commit, push) goes through :Git from vim-fugitive
-
 require("gitsigns").setup({
 	on_attach = function(bufnr)
 		local gitsigns = require("gitsigns")

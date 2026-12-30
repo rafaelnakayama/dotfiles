@@ -1,6 +1,3 @@
--- telescope-fzf-native has C code that needs 'make' after every install or update
--- (registered before vim.pack.add so it also fires on the first install)
-
 vim.api.nvim_create_autocmd("PackChanged", {
 	callback = function(ev)
 		local name, kind = ev.data.spec.name, ev.data.kind

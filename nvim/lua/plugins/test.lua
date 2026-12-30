@@ -1,5 +1,3 @@
--- pytest from inside neovim; needs pytest in the project's venv (plenary comes from telescope.lua)
-
 vim.pack.add({
 	{ src = 'https://github.com/nvim-neotest/nvim-nio' },
 	{ src = 'https://github.com/nvim-neotest/neotest' },

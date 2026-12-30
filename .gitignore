@@ -1,9 +1,8 @@
-# Allowlist: everything is ignored unless explicitly permitted below.
-# A file that is not listed here does not get committed by accident.
 /*
 
 !.gitignore
 !.gitmodules
+!README.md
 !install.sh
 !ghostty
 !git
@@ -14,7 +13,6 @@
 !tmux
 !zsh
 
-# Denied again inside the permitted directories
 **/.DS_Store
 **/*.log
 **/id_rsa*

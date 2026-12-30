@@ -16,9 +16,6 @@
 [submodule "shared/tmux/plugins/tmux-yank"]
 	path = tmux/plugins/tmux-yank
 	url = https://github.com/tmux-plugins/tmux-yank.git
-[submodule "shared/tmux/plugins/tmux-copycat"]
-	path = tmux/plugins/tmux-copycat
-	url = https://github.com/tmux-plugins/tmux-copycat.git
 [submodule "shared/tmux/plugins/tmux-resurrect"]
 	path = tmux/plugins/tmux-resurrect
 	url = https://github.com/tmux-plugins/tmux-resurrect.git

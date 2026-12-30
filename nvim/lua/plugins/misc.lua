@@ -9,7 +9,5 @@ require("nvim-surround").setup()
 require("ibl").setup()
 require("nvim-autopairs").setup()
 
--- docstring skeleton for the function or class under the cursor; Tab jumps between its fields
-
 require("neogen").setup({ snippet_engine = "nvim" })
 vim.keymap.set("n", "<leader>nd", "<cmd>Neogen<cr>", { desc = "Generate docstring" })

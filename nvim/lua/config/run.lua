@@ -2,13 +2,10 @@ vim.pack.add({
 	{ src = 'https://github.com/tpope/vim-dadbod' },
 })
 
--- :Run runs the current file; sql goes to $DATABASE_URL through vim-dadbod
-
 local runners = {
 	python = "python3",
 }
 
--- java compiles every file in the folder so classes can see each other; .class files go to a temp dir
 local function java_cmd()
 	local out = vim.fn.tempname()
 	return ("cd %s && javac -d %s *.java && java -cp %s %s"):format(

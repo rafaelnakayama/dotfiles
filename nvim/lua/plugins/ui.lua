@@ -6,10 +6,6 @@ vim.pack.add({
 	{ src = 'https://github.com/nvim-lualine/lualine.nvim' },
 })
 
--- matrix with distinct greens on pure black; these only apply when matrix loads
--- to go back to the previous look, swap the colorscheme line below for
--- vim.cmd.colorscheme("tokyonight-night")
-
 vim.api.nvim_create_autocmd("ColorScheme", {
 	pattern = "matrix",
 	callback = function()
@@ -32,13 +28,9 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 
 vim.cmd.colorscheme("matrix")
 
--- no folder arrows; the open/closed folder icon already shows the state
-
 require("nvim-tree").setup({
 	renderer = { icons = { show = { folder_arrow = false } } },
 })
-
--- one statusline for all splits; icons come from nvim-web-devicons
 
 require("lualine").setup({
 	options = {
